@@ -20,7 +20,7 @@
     "ascii-table": "^0.0.9",
     "discord-player": "^6.6.1",
     "discord.js-selfbot-v13": "^2.14.12",
-    "enmap": "^5.9.8",
+    "enmap": "^6.1.6",
     "ytdl-core": "^4.11.4"
   }
 }
